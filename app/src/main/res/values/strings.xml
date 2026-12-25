@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Wilokiz</string>
+    <string name="widget_big">Mascota grande, con botones</string>
+    <string name="widget_small">Mascota chica</string>
+    <string name="widget_hint">Tocá para adoptar\nuna mascota</string>
+</resources>

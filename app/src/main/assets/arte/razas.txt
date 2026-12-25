@@ -1,0 +1,58 @@
+perro|Mestizo|Caramelo
+perro|Mestizo|Manchado
+perro|Mestizo|Negro
+perro|Labrador|Dorado
+perro|Labrador|Chocolate
+perro|Labrador|Negro
+perro|Golden|Dorado
+perro|Golden|Claro
+perro|Ovejero alemán|Negro y fuego
+perro|Ovejero alemán|Negro
+perro|Caniche|Blanco
+perro|Caniche|Apricot
+perro|Caniche|Negro
+perro|Salchicha|Colorado
+perro|Salchicha|Negro y fuego
+perro|Border collie|Blanco y negro
+perro|Border collie|Blanco y marrón
+perro|Husky|Gris
+perro|Husky|Negro
+perro|Husky|Rojizo
+perro|Beagle|Tricolor
+perro|Bulldog francés|Crema
+perro|Bulldog francés|Negro
+perro|Bulldog francés|Atigrado
+perro|Chihuahua|Canela
+perro|Chihuahua|Negro y fuego
+perro|Boxer|Dorado
+gato|Común|Naranja
+gato|Común|Gris
+gato|Común|Negro
+gato|Común|Blanco
+gato|Común|Blanco y negro
+gato|Común|Tricolor
+gato|Común|Carey
+gato|Siamés|Clásico
+gato|Siamés|Azul
+gato|Persa|Blanco
+gato|Persa|Gris
+gato|Persa|Crema
+gato|Maine coon|Marrón atigrado
+gato|Maine coon|Plateado
+gato|Azul ruso|Azul
+gato|Esfinge|Rosado
+pez||Naranja
+pez||Azul
+pez||Rosa
+carpincho||Canela
+carpincho||Chocolate
+carpincho||Dorado
+pony||Alazán
+pony||Zaino
+pony||Tordillo
+pony||Overo
+pony||Palomino
+pony||Negro
+nubarron||Tormenta
+nubarron||Atardecer
+nubarron||Menta
